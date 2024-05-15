@@ -1,1 +1,0 @@
-This is a space for C Virtual Machine Spike.
