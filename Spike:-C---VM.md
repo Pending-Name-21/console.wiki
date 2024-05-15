@@ -1,1 +1,0 @@
-This space is for C++ VM Spike.
