@@ -1,0 +1,6 @@
+C is a compiled programming language that is converted directly into machine code for each hardware architecture in which is built. This direct compilation to machine code allows C programs to have high performance by taking full advantage of the specific CPU and system they are in.
+On the other hand, bytecode is an intermediate representation of code designed for interpreted languages or those running on virtual machines like Java's JVM or .NET's CLR. Bytecode acts as an abstraction layer that allows the same bytecode to execute on different hardware platforms by using a language-specific virtual machine to interpret and translate the bytecode to machine code at runtime.
+
+But, even thouh bytecode is not a standard in C, it is possible to compile C code to bytecode first before translating that bytecode to machine code at runtime. This can be done with theLLVM compiler infrastructure that can compile C to LLVM bytecode. But, this leads to the following disadvantages:
+* Performance overhead from bytecode translation compared to direct machine code compilation
+* Increased complexity over traditional compilation model
